@@ -3,6 +3,9 @@
 
 Youtube Link: https://youtu.be/ycdFWQ-XtT4 
 Github Link: https://github.com/GxDoDoxG/1151VR-HW8-413401522.git
+
+
+
 設計想法:
 玩家踩著雲往上跳，碰到最上面的旗子就過關。攝影機的 Controller 會跟著玩家的 position 加上 offset 移動。重生、過關動畫和遊戲場景之間的轉換都是用 LoadScene，而不是直接移動角色的位置，這樣每次重來所有東西都會回到初始狀態。跳躍時用 Physics.IgnoreCollision() 忽略玩家和雲的碰撞，讓玩家可以從下面穿過雲朵再踩上去。
 
